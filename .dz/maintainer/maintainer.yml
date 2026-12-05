@@ -91,7 +91,8 @@ release:
   channels: []
 
 escalate:
-  ask_before_acting: [breaking_change]
+  # Owner ruling 2026-12-05: no category asks a human; the platform's hardcoded asks (security, license, CLA) stay.
+  ask_before_acting: []
 
 # Cadence (owner, 2026-11-26: "not so damn much daily prs"): improve monthly, nothing fires
 # daily. Nothing is published, so there is no release-due. The weekly `health` checkup was removed on
