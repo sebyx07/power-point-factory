@@ -39,6 +39,6 @@ body:
     attributes:
       label: Version
       description: "commit SHA, bun --version, OS, LibreOffice version, PowerPoint version if relevant"
-      placeholder: "a1b2c3d, bun 1.4.4, Ubuntu 26.04, LibreOffice 26.2, PowerPoint 365"
+      placeholder: "a1b2c3d, bun 1.5.0, Ubuntu 26.04, LibreOffice 26.2, PowerPoint 365"
     validations:
       required: true
