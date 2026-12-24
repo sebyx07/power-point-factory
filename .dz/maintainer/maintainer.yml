@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://developerz.ai/schemas/maintainer.v1.json
 # developerz.ai maintainer policy — sebyx07/power-point-factory
 #
-# FULLY AI-MAINTAINED. The agent triages, answers, reviews, merges on a green `CI OK`, and closes
-# what has stalled. A clone-and-use template: `main` is the product, nothing is published.
+# FULLY AI-MAINTAINED. The agent triages, answers, reviews and closes what has stalled. It merges
+# its own and the dependency bots' PRs on a green `CI OK`; a person merges the rest. A clone-and-use template: `main` is the product, nothing is published.
 version: 1
 
 tone:
@@ -35,7 +35,9 @@ handoff:
 pr:
   wait_for_other_bots: []
   auto_merge: true
-  auto_merge_scope: any
+  # The bot merges its own and the dependency bots' pull requests. It reviews everyone else's, and a
+  # person with write access merges those once CI is green and every comment is resolved.
+  auto_merge_scope: own_and_dependency_bots
   require_review: true
   required_checks:
     - "CI OK"

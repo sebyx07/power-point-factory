@@ -1,6 +1,6 @@
 # Contributing
 
-Bug reports and pull requests are welcome at https://github.com/sebyx07/power-point-factory. AI-assisted contributions are welcome too; the same checks apply. This repo is AI-maintained by [developerz.ai](https://developerz.ai) (`.dz/`): an agent triages issues, reviews PRs and merges on a green `CI OK`.
+Bug reports and pull requests are welcome at https://github.com/sebyx07/power-point-factory. AI-assisted contributions are welcome too; the same checks apply. This repo is AI-maintained by [developerz.ai](https://developerz.ai) (`.dz/`): an agent triages issues and reviews PRs, and a maintainer merges yours once `CI OK` is green and every comment is resolved.
 
 ## Setup
 

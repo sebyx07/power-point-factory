@@ -128,6 +128,6 @@ Built for Claude Code (works with any agent that reads `AGENTS.md`):
 `out/` is gitignored for your decks. The **Halden sample's** `.pptx`, `.pdf` and PNGs are the one exception (whitelisted in `.gitignore`) so you can see what the factory produces. Generated Kubeez media in `presentations/**/assets/generated/` _is_ committed — it is source, and regenerating costs credits.
 
 ## Contributing
-Issues and PRs welcome — this repo is **AI-maintained** by [developerz.ai](https://developerz.ai): an agent triages, reviews and merges on a green `CI OK` ([`.dz/`](.dz/README.md)). See [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md).
+Issues and PRs welcome — this repo is **AI-maintained** by [developerz.ai](https://developerz.ai): an agent triages, reviews, and merges its own and the dependency bots' PRs on a green `CI OK`; a maintainer merges the rest ([`.dz/`](.dz/README.md)). See [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md).
 
 MIT licensed. Halden Logistics is fictional; its logo and photos were made for this repo.
