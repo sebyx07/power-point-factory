@@ -19,6 +19,10 @@ Corporate-grade presentations as code: Bun + TypeScript recipes → native, edit
 | Tests | `bun test` (bun:test) — alone it runs unit + layout contract tests only: fast local iteration |
 | AI media | Kubeez; no `KUBEEZ_API_KEY` → labeled placeholders + warnings, builds still pass |
 
+## Finding code: ulsp
+
+Ask the `ulsp` MCP server before a grep and read loop: `explore` for where something is and how it works, `relations` for who calls it. Before you change a symbol run `impact`, and fix the cause its callers share. Grep stays right for strings, comments and config.
+
 ## Commands
 
 | Command | What |
